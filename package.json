@@ -17,15 +17,15 @@
     "@typescript-eslint/parser": "8.74.0",
     "aws-cdk": "2.1149.0",
     "chokidar": "5.0.0",
-    "eslint": "10.15.0",
+    "eslint": "10.16.0",
     "jest": "30.5.2",
     "ts-jest": "29.4.15",
     "ts-node": "10.9.2",
     "typescript": "6.0.3"
   },
   "dependencies": {
-    "@fallobst22/cdk-cross-account-route53": "0.0.140",
-    "@trautonen/cdk-dns-validated-certificate": "0.1.77",
+    "@fallobst22/cdk-cross-account-route53": "0.0.141",
+    "@trautonen/cdk-dns-validated-certificate": "0.1.78",
     "aws-cdk-lib": "2.278.0",
     "aws-sdk": "2.1693.0",
     "constructs": "10.8.1",
