@@ -1,8 +1,8 @@
 //This script processes all json schema files and generated corresponding validators and their type declarations
 
 const glob = require("glob");
-const ts = require("typescript");
 const standaloneCode = require("ajv/dist/standalone");
+const { execFileSync } = require("node:child_process");
 const path = require("node:path");
 const fs = require("node:fs");
 const addFormats = require("ajv-formats");
@@ -61,23 +61,13 @@ meta.forEach(schema => {
 });
 
 //Generate validator typing declarations
-const tsOptions = {
-    allowJs: true,
-    declaration: true,
-    emitDeclarationOnly: true,
-};
-const createdFiles = {}
-const host = ts.createCompilerHost(tsOptions);
-host.writeFile = (fileName, contents) => createdFiles[fileName] = contents;
-
-const program = ts.createProgram(meta.map(schema => path.join(schema.dir, schema.validatorName)), tsOptions, host);
-program.emit();
-
-
-Object.entries(createdFiles).forEach(entry  => {
-    const [key, value] = entry;
-    fs.writeFileSync(key, value);
-})
+if (meta.length > 0) {
+    const tsc = path.join(path.dirname(require.resolve("typescript/package.json")), "bin", "tsc");
+    const validators = meta.map(schema => path.join(schema.dir, schema.validatorName));
+    execFileSync(process.execPath, [tsc, "--ignoreConfig", "--allowJs", "--declaration", "--emitDeclarationOnly", ...validators], {
+        stdio: "inherit"
+    });
+}
 
 //Generate typescript interfaces
 const interfaceOptions = {
