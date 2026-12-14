@@ -25,12 +25,12 @@
   },
   "devDependencies": {
     "@types/aws-lambda": "8.10.164",
-    "@types/content-disposition": "0.5.9",
+    "@types/content-disposition": "3.0.0",
     "@types/http-errors": "2.0.5",
     "@types/luxon": "3.7.6",
     "ajv": "8.20.0",
     "ajv-formats": "3.0.1",
-    "glob": "14.0.9",
+    "glob": "15.0.3",
     "json-schema-to-typescript": "16.0.0",
     "typescript": "6.0.3"
   },
