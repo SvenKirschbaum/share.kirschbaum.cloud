@@ -25,7 +25,7 @@
   },
   "devDependencies": {
     "@types/aws-lambda": "8.10.164",
-    "@types/content-disposition": "0.5.9",
+    "@types/content-disposition": "3.0.0",
     "@types/http-errors": "2.0.5",
     "@types/luxon": "3.7.6",
     "ajv": "8.20.0",
