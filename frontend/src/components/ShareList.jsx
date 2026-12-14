@@ -205,15 +205,13 @@ function StatsBarChart({series}) {
                             placement="bottom"
                             followCursor
                             enterDelay={0}
-                            componentsProps={{
+                            slotProps={{
                                 popper: {
+                                    disablePortal: true,
                                     sx: {
                                         zIndex: 2000,
                                     },
                                 },
-                            }}
-                            PopperProps={{
-                                disablePortal: true,
                             }}
                         >
                             <Box
@@ -372,7 +370,7 @@ function ShareEntry(props) {
                 disableFocusListener
                 disableTouchListener
                 enterTouchDelay={0}
-                componentsProps={{
+                slotProps={{
                     tooltip: {
                         sx: {
                             backgroundColor: "background.paper",
@@ -477,7 +475,7 @@ function ShareEntry(props) {
             <Box sx={{display: 'flex', flex: 1, minWidth: 0, gap: '8px'}}>
                 <Box sx={{flex: 1, minWidth: 0}}>
                     <ListItemText
-                        secondaryTypographyProps={{component: 'div'}}
+                        slotProps={{secondary: {component: 'div'}}}
                         secondary={center}
                         onClick={!upload ? (() => window.location.href = targetURL) : undefined}
                         sx={{
