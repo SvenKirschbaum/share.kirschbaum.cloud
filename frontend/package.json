@@ -9,9 +9,9 @@
     "@fontsource/roboto": "5.3.1",
     "@mui/icons-material": "9.6.0",
     "@mui/material": "9.6.0",
-    "@mui/x-date-pickers": "9.19.0",
+    "@mui/x-date-pickers": "9.20.0",
     "@reduxjs/toolkit": "^2.0.0",
-    "axios": "1.22.0",
+    "axios": "1.23.0",
     "http-proxy-middleware": "4.2.2",
     "luxon": "3.7.2",
     "oidc-client-ts": "^3.0.0",
@@ -30,9 +30,9 @@
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "@vitejs/plugin-basic-ssl": "2.3.0",
-    "@vitejs/plugin-react": "6.3.1",
+    "@vitejs/plugin-react": "6.4.0",
     "typescript": "7.1.2",
-    "vite": "8.4.4",
+    "vite": "8.4.5",
     "vite-plugin-svgr": "5.2.0"
   },
   "scripts": {
