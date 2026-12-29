@@ -56,6 +56,7 @@ export default class ShareStateStack extends Stack {
       cors: [
         {
           allowedMethods: [HttpMethods.PUT],
+          allowedHeaders: ['Content-Type'],
           allowedOrigins: ['*'],
           exposedHeaders: ['ETag'],
         },
